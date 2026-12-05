@@ -1,4 +1,4 @@
-# Hi, I'm Ali Navab Zadeh
+# Hi, I'm Ali
 
 Machine learning and data scientist in Toronto. MSc in Computer Science from Toronto Metropolitan University (2026).
 
